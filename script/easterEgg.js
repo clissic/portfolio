@@ -1,36 +1,34 @@
 const lang = document.documentElement.lang || "es";
 
-if (lang === "en") {
-     console.log(`%c
-     ███████╗ ██████╗  ██████╗      ██████╗  ███████╗ ██╗   ██╗
-     ╚════██║ ██╔══██╗██╔════╝      ██╔══██╗ ██╔════╝ ██║   ██║
-          ██║ ██████╔╝██║           ██║  ██║ ███████╗ ██║   ██║
-     ██╗  ██║ ██╔═══╝ ██║           ██║  ██║ ██╔════╝ ██║   ██║
-     ╚█████╔╝ ██║     ╚██████║      ██████╔╝ ███████║ ╚██████╔╝
-      ╚════╝  ╚═╝      ╚═════╝      ╚═════╝  ╚══════╝  ╚═════╝
-     
-           𝓙𝓹𝓬-𝓭𝓮𝓿 – Escape the Matrix
-     `, "color: #00ffae; font-family: monospace;");
-     console.log("%cjpc-dev – Development without the BS.", "color: #0ff; font-weight: bold;");
-     console.log("👀 You’re checking the console... You’re one of us.");
-     console.log("This isn’t a coincidence. jpc-dev isn’t a coincidence.");
-     console.log("Since you’re here... need a website that actually works? Hit me up 📩: joaquin.perez.coria@gmail.com");
-     console.log("Follow me on INSTAGRAM 📷: @jpc.dev");
-} else {
-     console.log(`%c
-     ███████╗ ██████╗  ██████╗      ██████╗  ███████╗ ██╗   ██╗
-     ╚════██║ ██╔══██╗██╔════╝      ██╔══██╗ ██╔════╝ ██║   ██║
-          ██║ ██████╔╝██║           ██║  ██║ ███████╗ ██║   ██║
-     ██╗  ██║ ██╔═══╝ ██║           ██║  ██║ ██╔════╝ ██║   ██║
-     ╚█████╔╝ ██║     ╚██████║      ██████╔╝ ███████║ ╚██████╔╝
-      ╚════╝  ╚═╝      ╚═════╝      ╚═════╝  ╚══════╝  ╚═════╝
-     
-           𝓙𝓹𝓬-𝓭𝓮𝓿 – Escape the Matrix
-     `, "color: #00ffae; font-family: monospace;");
-     console.log("%cjpc-dev – Desarrollo sin humo.", "color: #0ff; font-weight: bold;");
-     console.log("👀 Mirás la consola... Sos de los míos.");
-     console.log("Esto no es casualidad. jpc-dev no es casualidad.");
-     console.log("Ya que estás acá... ¿necesitás una web que funcione de verdad? Escribime 📩: joaquin.perez.coria@gmail.com");
-     console.log("Seguime en INSTAGRAM 📷: @jpc.dev");
-}
+const ascii = `
+     ▄▄▄██▀▀▀██▓███   ▄████▄  
+       ▒██  ▓██░  ██▒▒██▀ ▀█  
+       ░██  ▓██░ ██▓▒▒▓█    ▄ 
+    ▓██▄██▓ ▒██▄█▓▒ ▒▒▓▓▄ ▄██▒
+     ▓███▒  ▒██▒ ░  ░▒ ▓███▀ ░
+     ▒▓▒▒░  ▒▓▒░ ░  ░░ ░▒ ▒  ░
+     ▒ ░▒░  ░▒ ░       ░  ▒   
+     ░ ░ ░  ░░       ░        
+     ░   ░           ░ ░      
+                     ░        
+`;
 
+const styleHeader = "color: #ffffff; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 12px;";
+const styleAccent = "color: #ededed; font-weight: 600; font-family: 'Geist Mono', ui-monospace, monospace;";
+const styleMuted = "color: #707070; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 11px;";
+
+if (lang === "en") {
+  console.log("%c" + ascii, styleHeader);
+  console.log("%cjpc.dev — Clean code for real ideas.", styleAccent);
+  console.log("%c// You opened the console. You're one of us.", styleMuted);
+  console.log("%c// Need a site that actually works?", styleMuted);
+  console.log("%c→ joaquin.perez.coria@gmail.com", styleAccent);
+  console.log("%c→ instagram.com/jpc.dev", styleAccent);
+} else {
+  console.log("%c" + ascii, styleHeader);
+  console.log("%cjpc.dev — Código claro para ideas concretas.", styleAccent);
+  console.log("%c// Abriste la consola. Sos de los míos.", styleMuted);
+  console.log("%c// ¿Necesitás una web que funcione de verdad?", styleMuted);
+  console.log("%c→ joaquin.perez.coria@gmail.com", styleAccent);
+  console.log("%c→ instagram.com/jpc.dev", styleAccent);
+}

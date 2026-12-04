@@ -3,488 +3,681 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>JPC Developer Portafolio</title>
-    <meta name="description" content="Hello! I'm JPC and this is my personal portfolio. Here you will find professional information about me and my proyects." />
-    <meta name="keywords" content="HTML, CSS, javascript, web, developer, development, mern, portfolio, programmer, frontend, backend, fullstack" />
+    <title>JPC — Portafolio Developer</title>
+    <meta name="description" content="JPC es desarrollador MERN: webs rápidas, elegantes y confiables. Código claro para ideas concretas." />
+    <meta name="keywords" content="HTML, CSS, JavaScript, React, Node, MERN, portafolio, full-stack, desarrollador, frontend, backend" />
     <meta name="author" content="JPC Developer" />
-    <link rel="shortcut icon" href="../img/jpc-favicon.png" />
-    <link rel="stylesheet" href=".././styles.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <meta name="theme-color" content="#000000" />
+    <link rel="icon" type="image/svg+xml" href="../img/LogoJPC.svg" />
+    <link rel="shortcut icon" href="../img/LogoJPC.svg" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" />
+
+    <link rel="stylesheet" href="../styles.css" />
   </head>
+
   <body>
-    <a title="English version" href="../index.html" class="lang-btn">
-      <img src="../img/Flag_of_the_United_Kingdom.svg" alt="uk-flag" />
-    </a>
-    <div id="menu">
-      <a href="#"><img src="../img/LogoJPC.svg" /></a>
-      <ul>
-        <li><a href="#about">SOBRE MI</a></li>
-        <li><a href="#skills">HABILIDADES</a></li>
-        <li><a href="#certs">CERTS & EXP</a></li>
-        <li><a href="#work">MI TRABAJO</a></li>
-        <li><a href="#contact">CONTACTAME</a></li>
+    <!-- ============================== Nav ============================== -->
+    <nav class="nav" aria-label="Principal">
+      <a href="#top" class="nav-brand" aria-label="Inicio JPC">
+        <span class="logo-mark"><img src="../img/LogoJPC.svg" alt="Logo JPC" /></span>
+        <span>jpc.dev</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about">Sobre mí</a></li>
+        <li><a href="#skills">Stack</a></li>
+        <li><a href="#experience">Experiencia</a></li>
+        <li><a href="#work">Trabajos</a></li>
+        <li><a href="#contact">Contacto</a></li>
       </ul>
-    </div>
-    <div class="main-head">
-      <div class="main-head-div">
-        <h1 id="about" class="stack" style="--stacks: 3">
-          <span style="--index: 0">¡Hola! Soy JPC...</span>
-          <span style="--index: 1">¡Hola! Soy JPC...</span>
-          <span style="--index: 2">¡Hola! Soy JPC...</span>
-        </h1>
-        <h2 class="color-mask mern-title">{ Desarrollador Web MERN Stack }</h2>
+      <div class="nav-cta">
+        <a class="lang-switch" href="../index.html" title="English version" aria-label="English version">EN</a>
+        <a class="btn btn-primary btn-sm" href="#contact">
+          Contactar
+          <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M5.5 3.5h7v7M12.5 3.5L3.5 12.5" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
       </div>
-      <div id="main-img" class="main-head-div">
-        <!-- <img src="./img/code-wp.png" alt="Header img"> -->
-      </div>
-    </div>
-    <div class="prof-description">
-      <p>
-        <span class="text-matrix">La Matrix existe.</span> Está en los sistemas viejos, en los formularios eternos, en las páginas que no cargan.
-        <strong>Yo diseño salidas.</strong>
-        Desarrollo webs que funcionan, que comunican y que no hacen perder el tiempo. Sin vueltas. Sin verso. <strong>Código claro para ideas concretas.</strong> ¿Querés que te encuentren? <strong>Te hago visible.</strong> ¿Querés automatizar? <strong>Lo programo.</strong> ¿Querés dejar de depender solo de redes? <strong>Te doy presencia real.</strong>
+    </nav>
 
-        Yo soy <strong>JPC</strong> y voy a hacer que tu web te haga ganar. Actualmente me encuentro creando una comunidad en <a href="https://www.instagram.com/jpc.dev/" target="_blank">Instagram</a> así que, ¡pasá y empezá a seguirme!
-      </p>
-      <br />
-      <h2 id="" class="stack-small" style="--stacks: 3">
-        <span style="--index: 0">No vendo humo. Desarrollo soluciones.</span>
-        <span style="--index: 1">No vendo humo. Desarrollo soluciones.</span>
-        <span style="--index: 2">No vendo humo. Desarrollo soluciones.</span>
-      </h2>
-    </div>
-    <div id="skills">
-      <h2 class="t2 color-mask">HABILIDADES</h2>
-      <div class="skills-table">
-        <table>
-          <thead>
-            <th>LENGUAJES</th>
-            <th>FRAMEWORKS</th>
-            <th>LIBRERIAS</th>
-            <th>TECNOLOGIAS</th>
-            <th>BASES DE DATOS</th>
-          </thead>
-          <tbody>
-            <tr>
-              <td>
-                <div class="table-tech-div">
-                  <i class="fa-brands fa-html5"></i>
-                  <p>HTML:5</p>
-                </div>
-                <div class="table-tech-div">
-                  <i class="fa-brands fa-css3-alt"></i>
-                  <p>CSS:3</p>
-                </div>
-                <div class="table-tech-div">
-                  <i class="fa-brands fa-js"></i>
-                  <p>JavaScript</p>
-                </div>
-                <div class="table-tech-div">
-                  <i class="fa-brands fa-sass"></i>
-                  <p>SASS</p>
-                </div>
-              </td>
-              <td>
-                <div class="table-tech-div">
-                  <i class="fa-brands fa-react"></i>
-                  <p>React</p>
-                </div>
-                <div class="table-tech-div">
-                  <i class="fa-solid fa-e"></i>
-                  <p>Express</p>
-                </div>
-              </td>
-              <td>
-                <div class="table-tech-div">
-                  <i class="bi bi-bootstrap-fill"></i>
-                  <p>Bootstrap</p>
-                </div>
-                <div class="table-tech-div">
-                  <i class="fa-solid fa-key"></i>
-                  <p>Passport</p>
-                </div>
-                <div class="table-tech-div">
-                  <i class="fa-solid fa-otter"></i>
-                  <p>Mongoose</p>
-                </div>
-                <div class="table-tech-div">
-                  <i class="fa-solid fa-envelope-circle-check"></i>
-                  <p>Nodemailer</p>
-                </div>
-                <div class="table-tech-div">
-                  <i class="fa-solid fa-mug-hot"></i>
-                  <p>Mocha + Chai</p>
-                </div>
-                <div class="table-tech-div">
-                  <i class="fa-solid fa-bug"></i>
-                  <p>Winston</p>
-                </div>
-              </td>
-              <td>
-                <div class="table-tech-div">
-                  <i class="fa-solid fa-code"></i>
-                  <p>VS Code</p>
-                </div>
-                <div class="table-tech-div">
-                  <i class="fa-solid fa-user-astronaut"></i>
-                  <p>Postman</p>
-                </div>
-                <div class="table-tech-div">
-                  <i class="fa-brands fa-git-alt"></i>
-                  <p>Git + GitHub</p>
-                </div>
-                <div class="table-tech-div">
-                  <i class="fa-brands fa-figma"></i>
-                  <p>Figma</p>
-                </div>
-                <div class="table-tech-div">
-                  <i class="fa-solid fa-bolt"></i>
-                  <p>WebSocket</p>
-                </div>
-                <div class="table-tech-div">
-                  <i class="fa-brands fa-npm"></i>
-                  <p>NPM</p>
-                </div>
-              </td>
-              <td>
-                <div class="table-tech-div">
-                  <i class="fa-solid fa-leaf"></i>
-                  <p>MongoDB</p>
-                </div>
-                <div class="table-tech-div">
-                  <i class="fa-solid fa-database"></i>
-                  <p>MariaDB</p>
-                </div>
-                <div class="table-tech-div">
-                  <i class="fa-solid fa-fire"></i>
-                  <p>Firebase</p>
-                </div>
-              </td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-    <div id="certs">
-      <div class="certs-exp-div">
-        <div class="certs-div">
-          <h2 class="t2 color-mask">CERTIFICACIONES</h2>
-          <div class="cert-subdiv">
-            <a target="_blank" href="https://www.coderhouse.com.uy/certificados/653633eded57d07287e64e51" title="Click to see certificate on CoderHouse" class="card">
-              <div class="container-card bg-white-box">
-                <div class="container-card-award">
-                  <i class="fa-solid fa-award color-mask"></i>
-                  <img class="container-card-img" src="https://upload.wikimedia.org/wikipedia/commons/7/75/Logo_blackbg.png" alt="coderhouse logo" />
-                </div>
-                <p class="card-title">Desarrollo Web Fullstack</p>
-                <p class="card-description">Creación de servidores backend utilizando Express y NodeJS, empleando dependencias como Passport, Nodemailer, Bcrypt, Mongoose, etc. Incorporando gestión de sesiones y estableciendo conexiones con bases de datos MongoDB. Realización de pruebas de aplicaciones con Mocha, Chai y Supertest para un control de calidad integral.</p>
-              </div>
+    <!-- ============================== Hero ============================== -->
+    <header id="top" class="hero">
+      <div class="container">
+        <div class="hero-inner">
+          <div class="hero-badge">
+            <span class="pill">v2.0</span>
+            <span>Disponible para freelance · MERN Stack</span>
+          </div>
+
+          <h1 class="hero-title">¡Hola! Soy JPC.<br />Diseño salidas de la Matrix.</h1>
+
+          <p class="hero-sub">
+            Webs que <strong>funcionan</strong>, que <strong>comunican</strong>, que no hacen perder el tiempo.
+            Código claro para ideas concretas. Sin vueltas. Sin verso.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#work">
+              Ver mi trabajo
+              <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M3 8h10M9 4l4 4-4 4" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
             </a>
-
-            <a target="_blank" href="https://www.linkedin.com/in/joaquin-perez-coria/details/certifications/1635555088311/single-media-viewer/?profileId=ACoAACVZ9lgBhpcB7IFyixTCJIU6FM7XaIaq3oU" title="Click to see certificate on LinkedIn" class="card">
-              <div class="container-card bg-white-box">
-                <div class="container-card-award">
-                  <i class="fa-solid fa-award color-mask"></i>
-                  <img style="filter: brightness(0) invert(1) grayscale(100%)" class="container-card-img" src="https://jovenesaprogramar.edu.uy/storage/app/media/logo-jap-2022.svg" alt="jap logo" />
-                </div>
-                <p class="card-title">Desarrollo Web Frontend</p>
-                <p class="card-description">El curso de frontend abarcó HTML, CSS, JavaScript, Bootstrap para diseño de interfaz de usuario, Git para control de versiones y Express.js para desarrollo del lado del servidor. Proporcionó dominio de MariaDB para una gestión eficaz de la base de datos, garantizando un conjunto completo de habilidades en todo el conjunto de desarrollo web, desde el diseño de la interfaz de usuario hasta la codificación colaborativa y las aplicaciones del lado del servidor.</p>
-              </div>
+            <a class="btn btn-secondary" href="https://github.com/clissic" target="_blank" rel="noopener">
+              <svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden="true">
+                <path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 005.47 7.59c.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.42 7.42 0 014 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z" />
+              </svg>
+              GitHub
             </a>
           </div>
-        </div>
-        <div class="vertical-gap"></div>
-        <div class="exp-div">
-          <h2 class="t2 color-mask">EXPERIENCIA</h2>
-          <div class="exp-subdiv">
-            <div class="exp-subdiv-ap">
-              <h4>Desarrollo Web Fullstack | Septiembre 2023 - Día de la fecha</h4>
-              <div class="exp-subdiv-ap-display">
-                <div class="exp-subdiv-ap-display-div">
-                  <h5>ARMADA NACIONAL URUGUAYA</h5>
-                  <i class="fa-solid fa-ship"></i>
-                </div>
-                <ul>
-                  <br />
-                  <li>Desarrollo de un servidor en conjunto con su interfaz de usuario para la administración de multas impuestas dentro del recinto portuario del Puerto de Montevideo por parte de la Prefectura Nacional Naval.</li>
-                  <br />
-                  <li>Consultoría en relación al sistema web de ventanilla única para la realización de trámites públicos relacionados con la actividad náutica/portuaria.</li>
-                  <br />
-                  <p>
-                    <i title="Editor Visual Studio Code" class="fa-solid fa-laptop-code"></i>
-                    <i title="HMTL:5" class="fa-brands fa-html5"></i>
-                    <i title="CSS:3" class="fa-brands fa-css3-alt"></i>
-                    <i title="JavaScript" class="fa-brands fa-js"></i>
-                    <i title="Entorno de Desarrollo NodeJS" class="fa-brands fa-node-js"></i>
-                    <i title="Framework de Desarrollo Backend ExpressJS" class="fa-solid fa-e"></i>
-                    <i title="Librería de Autenticación Passport" class="fa-solid fa-key"></i>
-                    <i title="Base de Datos MongoDB" class="fa-solid fa-leaf"></i>
-                    <i title="Librería de Emails Nodemailer" class="fa-solid fa-envelope-circle-check"></i>
-                    <i title="Librería de Encriptado Bcrypt" class="fa-solid fa-lock"></i>
-                    <i title="Librería de Presentación Handlebars" class="bi bi-columns"></i>
-                  </p>
-                </ul>
-              </div>
+
+          <div class="hero-meta">
+            <div class="hero-meta-item">
+              <span class="hero-meta-label">Estado</span>
+              <span class="hero-meta-value">
+                <span class="status-dot"></span>
+                Abierto a proyectos
+              </span>
             </div>
-          </div>
-          <div class="exp-subdiv">
-            <div class="exp-subdiv-ap">
-              <h4>Desarrollo Web Fullstack | Septiembre 2023 - Día de la fecha</h4>
-              <div class="exp-subdiv-ap-display">
-                <div class="exp-subdiv-ap-display-div">
-                  <h5>ACTIVIDAD FREELANCE</h5>
-                  <i class="bi bi-briefcase-fill"></i>
-                </div>
-                <ul>
-                  <br />
-                  <li>Creación y mantenimiento de aplicaciones web escalables y seguras.</li>
-                  <br />
-                  <li>Diseñé e implementé soluciones CMS personalizadas para satisfacer los requisitos únicos de los clientes, lo que resultó en una mayor eficiencia y participación del usuario.</li>
-                  <br />
-                  <p>
-                    <i title="Editor Visual Studio Code" class="fa-solid fa-laptop-code"></i>
-                    <i title="HMTL:5" class="fa-brands fa-html5"></i>
-                    <i title="CSS:3" class="fa-brands fa-css3-alt"></i>
-                    <i title="JavaScript" class="fa-brands fa-js"></i>
-                    <i title="Base de Datos MongoDB" class="fa-solid fa-leaf"></i>
-                    <i title="Framework de Desarrollo Backend ExpressJS" class="fa-solid fa-e"></i>
-                    <i title="Framework de Desarrollo Frontend ReactJS" class="fa-brands fa-react"></i>
-                    <i title="Entorno de Desarrollo NodeJS" class="fa-brands fa-node-js"></i>
-                    <i title="Librería de Emails Nodemailer" class="fa-solid fa-envelope-circle-check"></i>
-                    <i title="Programa de Diseño Web Figma" class="fa-brands fa-figma"></i>
-                    <a href="#skills"><i title="Más listados en el apartado de HABILIDADES" class="fa-solid fa-folder-plus"></i></a>
-                  </p>
-                </ul>
-              </div>
+            <div class="hero-meta-item">
+              <span class="hero-meta-label">Ubicación</span>
+              <span class="hero-meta-value">Montevideo · UY</span>
+            </div>
+            <div class="hero-meta-item">
+              <span class="hero-meta-label">Foco</span>
+              <span class="hero-meta-value">Full-stack · MERN</span>
             </div>
           </div>
         </div>
       </div>
-    </div>
-    <div id="works">
-      <h2 id="work" class="t2 color-mask">MI TRABAJO</h2>
-      <div class="work-div">
-        <div class="work-div-card">
-          <i class="background-i fa-solid fa-anchor"></i>
-          <div style="display: flex; align-items: center; gap: 0.5rem; justify-content: center; margin: 1rem 0;">
-            <h3 class="color-mask" style="margin: 0;">Sistema SIGMU</h3>
-            <span class="tag oro">ORO</span>
-          </div>
-          <p>Aplicación fullstack con API REST basada en Express y MongoDB. Frontend realizado con Handlebars.</p>
-          <strong>MongoDB | ExpressJS | Handlebars | NodeJS</strong>
-          <div class="work-div-card-i">
-            <a target="_blank" class="color-mask" href="#work"><i class="bi bi-link-45deg"></i></a>
-            <a target="_blank" class="color-mask" href="https://github.com/clissic/SIGMU"><i class="bi bi-github"></i></a>
-          </div>
-        </div>
-        <div class="work-div-card">
-          <i class="background-i bi bi-building-fill"></i>
-          <div style="display: flex; align-items: center; gap: 0.5rem; justify-content: center; margin: 1rem 0;">
-            <h3 class="color-mask" style="margin: 0;">Bañales Arquitectura</h3>
-            <span class="tag plata">PLATA</span>
-          </div>
-          <p>Sitio web para estudio de arquitectura realizado con Bootstrap y persistencia en archivos JSON.</p>
-          <strong>Bootstrap | JSON | Lightbox | Animate</strong>
-          <div class="work-div-card-i">
-            <a target="_blank" class="color-mask" href="https://banalesarquitectura.uy"><i class="bi bi-link-45deg"></i></a>
-            <a target="_blank" class="color-mask" href="https://github.com/clissic/banalesArquitecto"><i class="bi bi-github"></i></a>
-          </div>
-        </div>
-        <div class="work-div-card">
-          <i class="background-i bi bi-car-front-fill"></i>
-          <div style="display: flex; align-items: center; gap: 0.5rem; justify-content: center; margin: 1rem 0;">
-            <h3 class="color-mask" style="margin: 0;">Boutique Automóviles</h3>
-            <span class="tag plata">PLATA</span>
-          </div>
-          <p>Sitio web para automotora realizado con Bootstrap y persistencia en archivos JSON.</p>
-          <strong>Bootstrap | JSON | Lightbox | Storage</strong>
-          <div class="work-div-card-i">
-            <a target="_blank" class="color-mask" href="#work"><i class="bi bi-link-45deg"></i></a>
-            <a target="_blank" class="color-mask" href="https://github.com/clissic/magicCandle"><i class="bi bi-github"></i></a>
-          </div>
-        </div>
-        <div class="work-div-card">
-          <i class="background-i fa-solid fa-shirt"></i>
-          <div style="display: flex; align-items: center; gap: 0.5rem; justify-content: center; margin: 1rem 0;">
-            <h3 class="color-mask" style="margin: 0;">A.Exclusive eCommerce</h3>
-            <span class="tag prueba">PRUEBA</span>
-          </div>
-          <p>Comercio electrónico completo realizado con JavaScript vanila y diseñado para propósitos demostrativos. Bootstrap utilizado como biblioteca frontend.</p>
-          <strong>SASS | JavaScript | NodeJS | Bootstrap</strong>
-          <div class="work-div-card-i">
-            <a target="_blank" class="color-mask" href="https://clissic.github.io/PF-Perez/"><i class="bi bi-link-45deg"></i></a>
-            <a target="_blank" class="color-mask" href="https://github.com/clissic/PF-Perez"><i class="bi bi-github"></i></a>
-          </div>
-        </div>
-        <div class="work-div-card">
-          <i class="background-i fa-solid fa-store"></i>
-          <div style="display: flex; align-items: center; gap: 0.5rem; justify-content: center; margin: 1rem 0;">
-            <h3 class="color-mask" style="margin: 0;">JAP eCommerce</h3>
-            <span class="tag prueba">PRUEBA</span>
-          </div>
-          <p>Frontend para JAP eCommerce diseñado para propósitos de demostración. Desarrollado con Bootstrap y JavaScript vanila.</p>
-          <strong>HTML | JavaScript | CSS | Bootstrap</strong>
-          <div class="work-div-card-i">
-            <a target="_blank" class="color-mask" href="https://github.com/clissic/workspace-JAP"><i class="bi bi-link-45deg"></i></a>
-            <a target="_blank" class="color-mask" href="https://clissic.github.io/workspace-JAP/"><i class="bi bi-github"></i></a>
-          </div>
-        </div>
-        <div class="work-div-card">
-          <i class="background-i bi bi-apple"></i>
-          <div style="display: flex; align-items: center; gap: 0.5rem; justify-content: center; margin: 1rem 0;">
-            <h3 class="color-mask" style="margin: 0;">iCommerce Store</h3>
-            <span class="tag prueba">PRUEBA</span>
-          </div>
-          <p>Aplicación completa de comercio electrónico de gadgets. Desarrollado con MongoDB, ExpressJS, Handlebars y Node.JS.</p>
-          <strong>NodeJS | ExpressJS | Passport | Nodemailer</strong>
-          <div class="work-div-card-i">
-            <a target="_blank" class="color-mask" href="https://coderbackend-production.onrender.com/"><i class="bi bi-link-45deg"></i></a>
-            <a target="_blank" class="color-mask" href="https://github.com/clissic/curso-backend"><i class="bi bi-github"></i></a>
-          </div>
-        </div>
-      </div>
+    </header>
 
-      <h2 id="startup" class="t2 color-mask">MI STARTUP</h2>
-      <div class="work-div">
-        <div class="work-div-card-startup glow-card">
-          <img class="startup-logo" src="../img/latiasImgLogo.png" alt="latias logo" />
-          <div style="display: flex; align-items: center; gap: 0.5rem; justify-content: center;">
-            <h3 class="color-mask" style="margin: 0;">Latias Academy</h3>
-            <span class="tag diamante">DIAMANTE</span>
-          </div>
-          <p>Estoy desarrollando una plataforma que acerca la educación náutica al escritorio de tu casa, con cursos online de navegación costera, astronómica y otros contenidos prácticos. La aplicación funciona en un entorno de desarrollo seguro y confiable, con un frontend rápido y responsivo para todo tipo de dispositivos. Cuenta con alertas personalizadas, generación automática de certificados, gestión segura de usuarios, comunicación por correo electrónico integrada y registro de errores en tiempo real.</p>
-          <strong>NodeJS | Vite | ReactJS | Bootstrap | SweetAlert | jsPDF</strong>
-          <br />
-          <strong>ExpressJS | Passport | Nodemailer | Bcrypt | Logger</strong>
-          <br />
-          <strong>MongoDB</strong>
-          <p>Si querés apoyar este proyecto y ayudarme a llevarlo al siguiente nivel, hacé clic en el enlace de PayPal. ¡Cada aporte suma!</p>
-          <div class="work-div-card-i">
-            <a target="_blank" class="color-mask" href="https://coderbackend-production.onrender.com/"><i class="bi bi-link-45deg"></i></a>
-            <a target="_blank" class="color-mask" href="https://github.com/clissic/curso-backend"><i class="bi bi-github"></i></a>
-            <a target="_blank" class="color-mask" href="https://github.com/clissic/curso-backend"><i class="bi bi-paypal"></i></a>
-          </div>
+    <!-- ============================== Manifesto ============================== -->
+    <section id="about" class="manifesto section">
+      <div class="container">
+        <div class="manifesto-inner">
+          <p>
+            <strong>La Matrix existe.</strong> Está en los sistemas viejos, en los formularios eternos, en las páginas que no cargan. Yo diseño salidas. ¿Querés que te encuentren? <strong>Te hago visible.</strong> ¿Querés automatizar? <strong>Lo programo.</strong> ¿Querés dejar de depender solo de redes? <strong>Te doy presencia real.</strong>
+            Yo soy <strong>JPC</strong> y voy a hacer que tu web te haga ganar. Actualmente armo comunidad en <a href="https://www.instagram.com/jpc.dev/" target="_blank" rel="noopener">Instagram</a> — pasá y empezá a seguirme.
+          </p>
+          <p class="manifesto-tagline">No vendo humo. Desarrollo soluciones.</p>
         </div>
       </div>
+    </section>
 
-      <div class="slider">
-        <div class="slide-track">
-          <div class="slide">
-            <img src="../img/brands/BA Logo.png" height="100" width="250" alt="BA Logo" />
+    <!-- ============================== Stack ============================== -->
+    <section id="skills" class="section">
+      <div class="container">
+        <header class="section-head">
+          <span class="eyebrow">Stack</span>
+          <h2 class="section-title">Las herramientas con las que entrego.</h2>
+          <p class="section-sub">Un stack curado, enfocado en el ecosistema MERN — probado, escalable y pragmático.</p>
+        </header>
+
+        <div class="skills-grid">
+          <div class="skills-col">
+            <span class="skills-col-title">Lenguajes</span>
+            <div class="skill-pill">
+              <svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+                <path d="M2 2h12l-1 11-5 1.5L3 13 2 2z" stroke-linejoin="round" /><path d="M11 5H5v2h6l-.4 4-2.6.8L5.4 11" stroke-linejoin="round" />
+              </svg>
+              HTML 5
+            </div>
+            <div class="skill-pill">
+              <svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+                <path d="M2 2h12l-1 11-5 1.5L3 13 2 2z" stroke-linejoin="round" /><path d="M5 5h6M5 9h6l-.4 3-2.6.8L5.4 12" stroke-linejoin="round" />
+              </svg>
+              CSS 3
+            </div>
+            <div class="skill-pill">
+              <svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+                <rect x="2" y="2" width="12" height="12" rx="1.5" /><path d="M7 9.5v1.5a1 1 0 11-2 0M9 11c.4.5 1 1 1.7 1 1.3 0 1.3-2 0-2.3-1-.2-1.7-.5-1.7-1.5 0-1.2 2.3-1.5 2.8-.2" stroke-linecap="round" />
+              </svg>
+              JavaScript
+            </div>
+            <div class="skill-pill">
+              <svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+                <path d="M3 11.5c1 1 2.5 1.5 4 1 1.7-.5.5-2-1-2.5-1.2-.4-2.5-1-1.5-2.5C5.5 6 7.5 5.5 9 7M13 5l-2.5 6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              SASS
+            </div>
+            <div class="skill-pill">
+              <svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+                <path d="M5 4l-3 4 3 4M11 4l3 4-3 4M9.5 3l-3 10" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              TypeScript-ready
+            </div>
           </div>
-          <div class="slide">
-            <img src="../img/brands/MC Logo.png" height="100" width="250" alt="MC Logo" />
+
+          <div class="skills-col">
+            <span class="skills-col-title">Frameworks</span>
+            <div class="skill-pill">
+              <svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true">
+                <ellipse cx="8" cy="8" rx="6.5" ry="2.5" /><ellipse cx="8" cy="8" rx="6.5" ry="2.5" transform="rotate(60 8 8)" /><ellipse cx="8" cy="8" rx="6.5" ry="2.5" transform="rotate(120 8 8)" /><circle cx="8" cy="8" r="1" fill="currentColor" />
+              </svg>
+              React
+            </div>
+            <div class="skill-pill">
+              <svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+                <path d="M3 3h10v10H3z" /><path d="M3 3l10 10" stroke-linecap="round" />
+              </svg>
+              Next.js-ready
+            </div>
+            <div class="skill-pill">
+              <svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+                <path d="M2 8h12M4 5h8M4 11h8" stroke-linecap="round" />
+              </svg>
+              Express
+            </div>
+            <div class="skill-pill">
+              <svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+                <path d="M8 1.5L13.5 5v6L8 14.5 2.5 11V5L8 1.5z" stroke-linejoin="round" /><path d="M8 5v3l2 1" stroke-linecap="round" />
+              </svg>
+              Node.js
+            </div>
+            <div class="skill-pill">
+              <svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+                <path d="M8 2L2 6l6 4 6-4-6-4zM2 10l6 4 6-4" stroke-linejoin="round" />
+              </svg>
+              Bootstrap
+            </div>
           </div>
-          <div class="slide">
-            <img src="../img/brands/SIGMU Logo.png" height="100" width="250" alt="BA Logo" />
+
+          <div class="skills-col">
+            <span class="skills-col-title">Librerías</span>
+            <div class="skill-pill">
+              <svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+                <circle cx="5.5" cy="8.5" r="2.5" /><path d="M8 8l5-5M11 3h2v2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              Passport
+            </div>
+            <div class="skill-pill">
+              <svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+                <ellipse cx="8" cy="5" rx="5" ry="2" /><path d="M3 5v6c0 1.1 2.2 2 5 2s5-.9 5-2V5" /><path d="M3 8c0 1.1 2.2 2 5 2s5-.9 5-2" />
+              </svg>
+              Mongoose
+            </div>
+            <div class="skill-pill">
+              <svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+                <rect x="2" y="4" width="12" height="9" rx="1.5" /><path d="M2 5l6 4 6-4" stroke-linejoin="round" />
+              </svg>
+              Nodemailer
+            </div>
+            <div class="skill-pill">
+              <svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+                <path d="M2 8c2-3 5-3 6 0s4 3 6 0" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              Mocha · Chai
+            </div>
+            <div class="skill-pill">
+              <svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+                <rect x="3" y="3" width="10" height="10" rx="1" /><path d="M6 6h4M6 9h4M6 12h2" stroke-linecap="round" />
+              </svg>
+              Winston · Logger
+            </div>
           </div>
-          <div class="slide">
-            <img src="../img/brands/BA Logo.png" height="100" width="250" alt="BA Logo" />
+
+          <div class="skills-col">
+            <span class="skills-col-title">Herramientas</span>
+            <div class="skill-pill">
+              <svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+                <path d="M5 4l-3 4 3 4M11 4l3 4-3 4" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              VS Code
+            </div>
+            <div class="skill-pill">
+              <svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+                <circle cx="8" cy="8" r="6" /><path d="M8 5v3l2 2" stroke-linecap="round" />
+              </svg>
+              Postman
+            </div>
+            <div class="skill-pill">
+              <svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+                <circle cx="4" cy="4" r="1.5" /><circle cx="12" cy="4" r="1.5" /><circle cx="8" cy="12" r="1.5" /><path d="M4 5.5v3l4 2M12 5.5v3l-4 2" />
+              </svg>
+              Git · GitHub
+            </div>
+            <div class="skill-pill">
+              <svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+                <rect x="3" y="3" width="10" height="10" rx="5" /><path d="M8 3v10M3 8h10" />
+              </svg>
+              Figma
+            </div>
+            <div class="skill-pill">
+              <svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+                <path d="M8 1l3 5h-2v4l-3-5h2V1z" stroke-linejoin="round" /><path d="M2 13h12" stroke-linecap="round" />
+              </svg>
+              WebSocket · NPM
+            </div>
           </div>
-          <div class="slide">
-            <img src="../img/brands/MC Logo.png" height="100" width="250" alt="MC Logo" />
-          </div>
-          <div class="slide">
-            <img src="../img/brands/SIGMU Logo.png" height="100" width="250" alt="BA Logo" />
-          </div>
-          <div class="slide">
-            <img src="../img/brands/BA Logo.png" height="100" width="250" alt="BA Logo" />
-          </div>
-          <div class="slide">
-            <img src="../img/brands/MC Logo.png" height="100" width="250" alt="MC Logo" />
-          </div>
-          <div class="slide">
-            <img src="../img/brands/SIGMU Logo.png" height="100" width="250" alt="BA Logo" />
-          </div>
-          <div class="slide">
-            <img src="../img/brands/BA Logo.png" height="100" width="250" alt="BA Logo" />
-          </div>
-          <div class="slide">
-            <img src="../img/brands/MC Logo.png" height="100" width="250" alt="MC Logo" />
-          </div>
-          <div class="slide">
-            <img src="../img/brands/SIGMU Logo.png" height="100" width="250" alt="BA Logo" />
-          </div>
-          <div class="slide">
-            <img src="../img/brands/BA Logo.png" height="100" width="250" alt="BA Logo" />
-          </div>
-          <div class="slide">
-            <img src="../img/brands/MC Logo.png" height="100" width="250" alt="MC Logo" />
+
+          <div class="skills-col">
+            <span class="skills-col-title">Bases de datos</span>
+            <div class="skill-pill">
+              <svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+                <ellipse cx="8" cy="4" rx="5" ry="2" /><path d="M3 4v8c0 1.1 2.2 2 5 2s5-.9 5-2V4" /><path d="M3 8c0 1.1 2.2 2 5 2s5-.9 5-2" />
+              </svg>
+              MongoDB
+            </div>
+            <div class="skill-pill">
+              <svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+                <ellipse cx="8" cy="4" rx="5" ry="2" /><path d="M3 4v8c0 1.1 2.2 2 5 2s5-.9 5-2V4" /><path d="M3 8c0 1.1 2.2 2 5 2s5-.9 5-2" />
+              </svg>
+              MariaDB
+            </div>
+            <div class="skill-pill">
+              <svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+                <path d="M5 13L3 5l5 8 5-10-2 11-3-1z" stroke-linejoin="round" />
+              </svg>
+              Firebase
+            </div>
+            <div class="skill-pill">
+              <svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+                <ellipse cx="8" cy="4" rx="5" ry="2" /><path d="M3 4v8c0 1.1 2.2 2 5 2s5-.9 5-2V4" />
+              </svg>
+              PostgreSQL-ready
+            </div>
           </div>
         </div>
       </div>
-    </div>
-    <div id="contact">
-      <h2 class="t2 color-mask">CONTACTAME</h2>
-      <div class="contact-div">
-        <form class="contact-subdiv" action="https://formsubmit.co/a88880cc162e7bc4d5a7223628f3bda7" method="post">
-          <div class="input-v1">
-            <label for="name">Nombre: </label>
-            <input type="text" name="name" required />
+    </section>
+
+    <!-- ============================== Experiencia + Certs ============================== -->
+    <section id="experience" class="section">
+      <div class="container">
+        <header class="section-head">
+          <span class="eyebrow">Experiencia y credenciales</span>
+          <h2 class="section-title">Dónde entregué, qué aprendí.</h2>
+        </header>
+
+        <div class="two-col">
+          <div class="col-block">
+            <span class="col-block-title">Certificaciones</span>
+
+            <a target="_blank" rel="noopener" href="https://www.coderhouse.com.uy/certificados/653633eded57d07287e64e51" class="cert-card">
+              <div class="cert-head">
+                <div class="cert-issuer">
+                  <img src="https://upload.wikimedia.org/wikipedia/commons/7/75/Logo_blackbg.png" alt="CoderHouse" />
+                  CoderHouse
+                </div>
+                <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path d="M5.5 3.5h7v7M12.5 3.5L3.5 12.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <h3 class="cert-title">Desarrollo Web Fullstack</h3>
+              <p class="cert-desc">Servidores backend con Express y Node.js usando Passport, Nodemailer, Bcrypt y Mongoose. Gestión de sesiones, integración con MongoDB y pruebas con Mocha, Chai y Supertest.</p>
+            </a>
+
+            <a target="_blank" rel="noopener" href="https://www.linkedin.com/in/joaquin-perez-coria/details/certifications/1635555088311/single-media-viewer/?profileId=ACoAACVZ9lgBhpcB7IFyixTCJIU6FM7XaIaq3oU" class="cert-card">
+              <div class="cert-head">
+                <div class="cert-issuer">
+                  <img class="invert" src="https://voxy.com/wp-content/uploads/2023/05/Logo-jovenes-Programare1w.png" alt="JaP" />
+                  Jóvenes a Programar
+                </div>
+                <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path d="M5.5 3.5h7v7M12.5 3.5L3.5 12.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <h3 class="cert-title">Desarrollo Web Frontend</h3>
+              <p class="cert-desc">HTML, CSS, JavaScript, Bootstrap, Git y Express.js. Manejo práctico de MariaDB para una gestión eficaz de la base de datos — un set completo de skills de la pila web.</p>
+            </a>
           </div>
-          <div class="input-v1">
-            <label for="email">Email: </label>
-            <input type="email" name="email" required />
+
+          <div class="col-block">
+            <span class="col-block-title">Experiencia</span>
+
+            <article class="exp-item">
+              <div class="exp-meta">
+                <span>Sep 2023 — Presente</span>
+                <span>Tiempo completo</span>
+              </div>
+              <h3 class="exp-role">Desarrollador Full-stack</h3>
+              <span class="exp-org">Armada Nacional Uruguaya</span>
+              <ul class="exp-list">
+                <li>Servidor e interfaz para administrar las multas impuestas dentro del Puerto de Montevideo por la Prefectura Nacional Naval.</li>
+                <li>Consultoría sobre el sistema web de ventanilla única para trámites públicos náuticos/portuarios.</li>
+              </ul>
+              <div class="exp-stack">
+                <span class="stack-chip">Node.js</span>
+                <span class="stack-chip">Express</span>
+                <span class="stack-chip">MongoDB</span>
+                <span class="stack-chip">Passport</span>
+                <span class="stack-chip">Handlebars</span>
+                <span class="stack-chip">Bcrypt</span>
+                <span class="stack-chip">Nodemailer</span>
+              </div>
+            </article>
+
+            <article class="exp-item">
+              <div class="exp-meta">
+                <span>Sep 2023 — Presente</span>
+                <span>Freelance</span>
+              </div>
+              <h3 class="exp-role">Full-stack Freelance</h3>
+              <span class="exp-org">Independiente</span>
+              <ul class="exp-list">
+                <li>Creación y mantenimiento de aplicaciones web escalables y seguras para múltiples clientes.</li>
+                <li>Diseñé e implementé soluciones CMS personalizadas para cada requerimiento.</li>
+              </ul>
+              <div class="exp-stack">
+                <span class="stack-chip">React</span>
+                <span class="stack-chip">Node.js</span>
+                <span class="stack-chip">Express</span>
+                <span class="stack-chip">MongoDB</span>
+                <span class="stack-chip">Figma</span>
+                <span class="stack-chip">Nodemailer</span>
+              </div>
+            </article>
           </div>
-          <div class="input-textarea">
-            <label for="body">Cuerpo: </label>
-            <textarea name="body" cols="80" rows="2" placeholder="Hazme saber que necesitas..." required></textarea>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== Trabajos ============================== -->
+    <section id="work" class="section">
+      <div class="container">
+        <header class="section-head">
+          <span class="eyebrow">Trabajos seleccionados</span>
+          <h2 class="section-title">Proyectos que diseñé, desarrollé y entregué.</h2>
+          <p class="section-sub">Desde APIs REST hasta plataformas de comercio — cada proyecto es una solución real, no un tutorial.</p>
+        </header>
+
+        <div class="work-grid">
+          <article class="work-card">
+            <div class="work-card-head">
+              <h3 class="work-card-title">Sistema Centinela</h3>
+              <span class="tag gold">Oro</span>
+            </div>
+            <p class="work-card-desc">Sistema de gestión integral para la organización de toda la fuerza naval.</p>
+            <span class="work-card-stack">MongoDB · ExpressJS · React · Node.js</span>
+            <div class="work-card-links">
+              <a class="icon-btn" href="https://github.com/clissic/SIGMU" target="_blank" rel="noopener" aria-label="Ver código en GitHub">
+                <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 005.47 7.59c.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.42 7.42 0 014 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-card-head">
+              <h3 class="work-card-title">Bañales Arquitectura</h3>
+              <span class="tag silver">Plata</span>
+            </div>
+            <p class="work-card-desc">Sitio web para estudio de arquitectura. Hecho con Bootstrap y persistencia en archivos JSON.</p>
+            <span class="work-card-stack">Bootstrap · JSON · Lightbox · Animate</span>
+            <div class="work-card-links">
+              <a class="icon-btn" href="https://banalesarquitectura.uy/" target="_blank" rel="noopener" aria-label="Visitar sitio en vivo">
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5.5 3.5h7v7M12.5 3.5L3.5 12.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+              <a class="icon-btn" href="https://github.com/clissic/banalesArquitecto" target="_blank" rel="noopener" aria-label="Ver código en GitHub">
+                <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 005.47 7.59c.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.42 7.42 0 014 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-card-head">
+              <h3 class="work-card-title">Boutique Automóviles</h3>
+              <span class="tag silver">Plata</span>
+            </div>
+            <p class="work-card-desc">Sitio web para automotora con Bootstrap y persistencia en archivos JSON. Galería con Lightbox.</p>
+            <span class="work-card-stack">Bootstrap · JSON · Lightbox · LocalStorage</span>
+            <div class="work-card-links">
+              <a class="icon-btn" href="https://clissic.github.io/BoutiqueAutomoviles/" target="_blank" rel="noopener" aria-label="Visitar sitio en vivo">
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5.5 3.5h7v7M12.5 3.5L3.5 12.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+              <a class="icon-btn" href="https://github.com/clissic/BoutiqueAutomoviles" target="_blank" rel="noopener" aria-label="Ver código en GitHub">
+                <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 005.47 7.59c.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.42 7.42 0 014 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-card-head">
+              <h3 class="work-card-title">A.Exclusive eCommerce</h3>
+              <span class="tag test">Demo</span>
+            </div>
+            <p class="work-card-desc">eCommerce con JavaScript vanilla diseñado para fines demostrativos. Bootstrap como librería frontend.</p>
+            <span class="work-card-stack">SASS · JavaScript · Node.js · Bootstrap</span>
+            <div class="work-card-links">
+              <a class="icon-btn" href="https://clissic.github.io/PF-Perez/" target="_blank" rel="noopener" aria-label="Ver demo en vivo">
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5.5 3.5h7v7M12.5 3.5L3.5 12.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+              <a class="icon-btn" href="https://github.com/clissic/PF-Perez" target="_blank" rel="noopener" aria-label="Ver código en GitHub">
+                <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 005.47 7.59c.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.42 7.42 0 014 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-card-head">
+              <h3 class="work-card-title">JAP eCommerce</h3>
+              <span class="tag test">Demo</span>
+            </div>
+            <p class="work-card-desc">Frontend para JAP eCommerce diseñado con fines de demostración. Desarrollado con Bootstrap y JS vanilla.</p>
+            <span class="work-card-stack">HTML · JavaScript · CSS · Bootstrap</span>
+            <div class="work-card-links">
+              <a class="icon-btn" href="https://clissic.github.io/workspace-JAP/" target="_blank" rel="noopener" aria-label="Ver demo en vivo">
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5.5 3.5h7v7M12.5 3.5L3.5 12.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+              <a class="icon-btn" href="https://github.com/clissic/workspace-JAP" target="_blank" rel="noopener" aria-label="Ver código en GitHub">
+                <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 005.47 7.59c.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.42 7.42 0 014 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-card-head">
+              <h3 class="work-card-title">iCommerce Store</h3>
+              <span class="tag test">Demo</span>
+            </div>
+            <p class="work-card-desc">eCommerce de gadgets fullstack. Desarrollada con MongoDB, ExpressJS, Handlebars y Node.js.</p>
+            <span class="work-card-stack">Node.js · Express · Passport · Nodemailer</span>
+            <div class="work-card-links">
+              <a class="icon-btn" href="https://coderbackend-production.onrender.com/" target="_blank" rel="noopener" aria-label="Ver demo en vivo">
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5.5 3.5h7v7M12.5 3.5L3.5 12.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+              <a class="icon-btn" href="https://github.com/clissic/curso-backend" target="_blank" rel="noopener" aria-label="Ver código en GitHub">
+                <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 005.47 7.59c.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.42 7.42 0 014 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== Featured / Startup ============================== -->
+    <section id="startup" class="section">
+      <div class="container">
+        <header class="section-head">
+          <span class="eyebrow">Proyecto founder</span>
+          <h2 class="section-title">Mi startup en construcción.</h2>
+        </header>
+
+        <div class="featured">
+          <div class="featured-art">
+            <img src="../img/latiasImgLogo.png" alt="Logo Latias Academy" />
           </div>
-          <div class="input-radio">
-            <label for="area">Área: </label>
-            <p><input type="radio" name="area" value="Diseño web" required /> Diseño web.</p>
-            <p><input type="radio" name="area" value="Desarrollo web" required /> Desarrollo web.</p>
-            <p><input type="radio" name="area" value="Mentoría" required /> Mentoría.</p>
+          <div class="featured-body">
+            <div class="featured-head">
+              <h3 class="featured-title">Latias Academy</h3>
+              <span class="tag diamond">Diamante</span>
+            </div>
+            <p class="featured-desc">
+              Plataforma que acerca la educación náutica al escritorio de tu casa — cursos online de navegación costera, astronómica y otros contenidos prácticos. Construida sobre un backend seguro, con alertas personalizadas, generación automática de certificados, gestión segura de usuarios, comunicación por email integrada y logging de errores en tiempo real.
+            </p>
+            <div class="featured-stack">
+              Node.js · Vite · React · Bootstrap · SweetAlert · jsPDF<br />
+              Express · Passport · Nodemailer · Bcrypt · Winston<br />
+              MongoDB
+            </div>
+            <div class="featured-actions">
+              <button type="button" class="btn btn-secondary btn-sm" disabled aria-disabled="true" title="Aún sin despliegue público">
+                Visitar
+                <span class="btn-tag">pronto</span>
+              </button>
+              <a class="btn btn-secondary btn-sm" href="https://github.com/clissic/latias-front" target="_blank" rel="noopener">
+                <svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 005.47 7.59c.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.42 7.42 0 014 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+                Frontend
+              </a>
+              <a class="btn btn-secondary btn-sm" href="https://github.com/clissic/latias-back" target="_blank" rel="noopener">
+                <svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 005.47 7.59c.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.42 7.42 0 014 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+                Backend
+              </a>
+              <a class="btn btn-ghost btn-sm" href="https://github.com/clissic/curso-backend" target="_blank" rel="noopener">
+                Apoyar · PayPal
+              </a>
+            </div>
           </div>
-          <div class="input-checkbox">
-            <p><input type="checkbox" name="accept" value="Interactions accepted" required /> Acepto que JPC me contacte por correo electrónico para futuras interacciones.</p>
+        </div>
+
+        <div class="marquee" aria-hidden="true">
+          <div class="marquee-track">
+            <div class="marquee-item"><img src="../img/brands/AA Logo.png" alt="" /></div>
+            <div class="marquee-item"><img src="../img/brands/APM Logo.png" alt="" /></div>
+            <div class="marquee-item"><img src="../img/brands/BA Logo.png" alt="" /></div>
+            <div class="marquee-item"><img src="../img/brands/LA Logo.png" alt="" /></div>
+            <div class="marquee-item"><img src="../img/brands/BAu Logo.png" alt="" /></div>
+            <div class="marquee-item"><img src="../img/brands/MC Logo.png" alt="" /></div>
+            <div class="marquee-item"><img src="../img/brands/SIGMU Logo.png" alt="" /></div>
+            <div class="marquee-item"><img src="../img/brands/AA Logo.png" alt="" /></div>
+            <div class="marquee-item"><img src="../img/brands/APM Logo.png" alt="" /></div>
+            <div class="marquee-item"><img src="../img/brands/BA Logo.png" alt="" /></div>
+            <div class="marquee-item"><img src="../img/brands/LA Logo.png" alt="" /></div>
+            <div class="marquee-item"><img src="../img/brands/BAu Logo.png" alt="" /></div>
+            <div class="marquee-item"><img src="../img/brands/MC Logo.png" alt="" /></div>
+            <div class="marquee-item"><img src="../img/brands/SIGMU Logo.png" alt="" /></div>
           </div>
-          <div class="submit-cont">
-            <button type="submit" id="submit-btn">ENVIAR</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== Contacto ============================== -->
+    <section id="contact" class="section">
+      <div class="container">
+        <header class="section-head">
+          <span class="eyebrow">Contacto</span>
+          <h2 class="section-title">Hagamos algo que realmente funcione.</h2>
+          <p class="section-sub">Contame qué necesitás. Te respondo en menos de 24 horas.</p>
+        </header>
+
+        <div class="contact-grid">
+          <form class="contact-form" action="https://formsubmit.co/a88880cc162e7bc4d5a7223628f3bda7" method="post">
+            <div class="field-row">
+              <div class="field">
+                <label for="name">Nombre</label>
+                <input id="name" type="text" name="name" placeholder="Tu nombre" required />
+              </div>
+              <div class="field">
+                <label for="email">Email</label>
+                <input id="email" type="email" name="email" placeholder="vos@dominio.com" required />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="body">Mensaje</label>
+              <textarea id="body" name="body" placeholder="Contame qué tenés en mente..." required></textarea>
+            </div>
+
+            <div class="field">
+              <label>Área</label>
+              <div class="radio-group">
+                <label class="radio-opt"><input type="radio" name="area" value="Diseño web" required /> Diseño web</label>
+                <label class="radio-opt"><input type="radio" name="area" value="Desarrollo web" required /> Desarrollo web</label>
+                <label class="radio-opt"><input type="radio" name="area" value="Mentoría" required /> Mentoría</label>
+              </div>
+            </div>
+
+            <label class="check-opt">
+              <input type="checkbox" name="accept" value="Interactions accepted" required />
+              Acepto que JPC me contacte por email para futuras interacciones.
+            </label>
+
+            <button type="submit" class="btn btn-primary">
+              Enviar mensaje
+              <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M2 8h12M9 4l5 4-5 4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </form>
+
+          <aside class="contact-aside">
+            <span class="quote-mark">“</span>
+            <p class="quote-body">
+              Embárcate en un viaje transformador para tus aspiraciones digitales. Convertir tu visión en una realidad online cautivadora no es magia: es habilidad en acción. Desde el concepto hasta la ejecución, canalizo dedicación y competencia para que tu sitio se destaque.
+            </p>
+            <span class="quote-author">J. Pérez Coria</span>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== Footer ============================== -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="#top" class="nav-brand" aria-label="Inicio JPC">
+              <span class="logo-mark"><img src="../img/LogoJPC.svg" alt="Logo JPC" /></span>
+              <span>jpc.dev</span>
+            </a>
+            <p>Desarrollador MERN. Código claro para ideas concretas. Desde Montevideo.</p>
           </div>
-        </form>
-        <div class="contact-subdiv personal-quote">
-          <i class="bi bi-quote"></i>
+
           <div>
-            <p>Embárcate en un viaje transformador para tus aspiraciones digitales con mi experiencia en desarrollo web. Convertir tu visión en una realidad online cautivadora no es magia; es habilidad en acción. Desde el concepto hasta la ejecución, canalizo la dedicación y la competencia para garantizar que tu sitio web se destaque. En el dinámico mundo del desarrollo web, aporto dominio técnico y un toque artístico. Eleva tu presencia en línea, donde el arte de las posibilidades se encuentra con la ciencia de la habilidad y el compromiso con la excelencia.</p>
-            <span class="color-mask">J. Pérez Coria</span>
+            <p class="footer-col-title">Navegación</p>
+            <ul class="footer-links">
+              <li><a href="#about">Sobre mí</a></li>
+              <li><a href="#skills">Stack</a></li>
+              <li><a href="#experience">Experiencia</a></li>
+              <li><a href="#work">Trabajos</a></li>
+              <li><a href="#contact">Contacto</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <p class="footer-col-title">Conectar</p>
+            <div class="footer-social">
+              <a class="icon-btn" href="https://www.linkedin.com/in/joaqu%C3%ADn-p%C3%A9rez-coria/?locale=en_US" target="_blank" rel="noopener" aria-label="LinkedIn">
+                <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M13.6 0H2.4C1.1 0 0 1.1 0 2.4v11.2C0 14.9 1.1 16 2.4 16h11.2c1.3 0 2.4-1.1 2.4-2.4V2.4C16 1.1 14.9 0 13.6 0zM4.8 13.6H2.4V6.4h2.4v7.2zM3.6 5.3a1.4 1.4 0 110-2.8 1.4 1.4 0 010 2.8zm10 8.3h-2.4V10c0-.9 0-2-1.2-2s-1.4 1-1.4 1.9v3.7H6.2V6.4h2.3v1h0c.3-.6 1.1-1.2 2.2-1.2 2.4 0 2.8 1.6 2.8 3.6v3.8z"/></svg>
+              </a>
+              <a class="icon-btn" href="https://github.com/clissic" target="_blank" rel="noopener" aria-label="GitHub">
+                <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 005.47 7.59c.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.42 7.42 0 014 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+              </a>
+              <a class="icon-btn" href="https://www.instagram.com/jpc.dev/" target="_blank" rel="noopener" aria-label="Instagram">
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="2" y="2" width="12" height="12" rx="3"/><circle cx="8" cy="8" r="2.8"/><circle cx="11.6" cy="4.4" r="0.7" fill="currentColor"/></svg>
+              </a>
+              <a class="icon-btn" href="https://twitter.com/joacoperezcoria" target="_blank" rel="noopener" aria-label="X / Twitter">
+                <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M12.7 1.5h2.3L9.9 7.3l6 7.2H11l-3.7-4.7-4.2 4.7H.7l5.5-6.2L.5 1.5h4.9l3.3 4.3 3.9-4.3zm-.8 11.6h1.3L4.2 2.8H2.8l9.1 10.3z"/></svg>
+              </a>
+              <a class="icon-btn" href="https://wa.me/+59898511770" target="_blank" rel="noopener" aria-label="WhatsApp">
+                <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M11.5 9.4c-.2-.1-1.1-.5-1.3-.6-.2-.1-.3-.1-.4.1-.1.2-.5.6-.6.8-.1.1-.2.2-.4.1-.7-.3-1.4-.7-2-1.6-.2-.3 0-.3.2-.5.1-.1.2-.3.3-.4.1-.1.1-.2.2-.4 0-.1 0-.3 0-.4 0-.1-.4-1-.6-1.4-.2-.3-.3-.3-.4-.3-.1 0-.2 0-.4 0-.1 0-.4 0-.6.3-.2.2-.8.8-.8 2s.8 2.3.9 2.5c.1.2 1.7 2.5 4 3.5 1.4.5 1.9.6 2.6.5.4-.1 1.2-.5 1.4-1 .2-.5.2-.9.1-1-.1-.1-.3-.2-.5-.3zM8 0a8 8 0 00-6.8 12.3L0 16l3.8-1.2A8 8 0 108 0z"/></svg>
+              </a>
+              <a class="icon-btn" href="mailto:joaquin.perez.coria@gmail.com" aria-label="Email">
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="2" y="3" width="12" height="10" rx="1.5"/><path d="M2 5l6 4 6-4" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
           </div>
         </div>
-      </div>
-    </div>
-    <div class="end-line">
-      <!-- SE RELLENA CON CSS -->
-    </div>
-    <footer id="footer">
-      <div class="footer-div footer-credits">
-        <img src="../img/LogoJPC-orange.svg" alt="Logo JPC" />
-        <div class="footer-credits-p">
-          <p>
-            Desarrollado por <a class="color-mask" href="#about"><strong>JPC®</strong></a
-            >.
-          </p>
-          <p>
-            Sígueme en <a class="color-mask" target="_blank" href="https://www.instagram.com/jpc.dev/"><strong>Instagram!</strong></a>
-          </p>
+
+        <div class="footer-bottom">
+          <span>© 2026 JPC® · Hecho con intención.</span>
+          <a href="../legacy/index.html" title="Ver versión legacy">Ver v1 (legacy) →</a>
         </div>
-      </div>
-      <div class="footer-div footer-social-media">
-        <p class="color-mask">Redes Sociales:</p>
-        <div class="footer-social-media-icons">
-          <a class="social-icon" href="https://www.linkedin.com/in/joaqu%C3%ADn-p%C3%A9rez-coria/?locale=en_US" target="_blank"><i class="bi bi-linkedin"></i></a>
-          <a class="social-icon" href="https://github.com/clissic" target="_blank"><i class="bi bi-github"></i></a>
-          <a class="social-icon" href="https://www.instagram.com/jpc.dev/" target="_blank"><i class="bi bi-instagram"></i></a>
-          <a class="social-icon" href="https://twitter.com/joacoperezcoria" target="_blank"><i class="bi bi-twitter-x"></i></a>
-          <a class="social-icon" href="https://steamcommunity.com/id/clissic" target="_blank"><i class="bi bi-steam"></i></a>
-          <a class="social-icon" href="https://wa.me/+59898511770" target="_blank"><i class="bi bi-whatsapp"></i></a>
-          <a class="social-icon" href="mailto:joaquin.perez.coria@gmail.com" target="_blank"><i class="bi bi-envelope-fill"></i></a>
-        </div>
-      </div>
-      <div class="footer-div">
-        <img class="neon-cat" src="../img/neon-cat.jpg" alt="neon cat" />
       </div>
     </footer>
+
+    <script src="../script/easterEgg.js"></script>
+    <script>
+      document.querySelectorAll('.work-card').forEach((card) => {
+        card.addEventListener('mousemove', (e) => {
+          const r = card.getBoundingClientRect();
+          card.style.setProperty('--mx', `${e.clientX - r.left}px`);
+          card.style.setProperty('--my', `${e.clientY - r.top}px`);
+        });
+      });
+    </script>
   </body>
-  <script src="../script/easterEgg.js"></script>
-  <script src="https://kit.fontawesome.com/bef6e143cb.js" crossorigin="anonymous"></script>
 </html>
