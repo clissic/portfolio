@@ -1,0 +1,15 @@
+{
+  "name": "portfolio",
+  "version": "3.0.0",
+  "private": true,
+  "description": "Personal portfolio of Joaquín Pérez Coria",
+  "engines": {
+    "node": ">=22.23.5 <23"
+  },
+  "scripts": {
+    "vendor": "node scripts/copy-vendor.mjs"
+  },
+  "dependencies": {
+    "bootstrap": "5.3.9"
+  }
+}
