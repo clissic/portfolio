@@ -16,9 +16,11 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" />
 
     <link rel="stylesheet" href="../styles.css" />
+    <script>document.documentElement.classList.add("js");</script>
   </head>
 
   <body>
+    <div class="cursor-glow" aria-hidden="true"></div>
     <!-- ============================== Nav ============================== -->
     <nav class="nav" aria-label="Principal">
       <a href="#top" class="nav-brand" aria-label="Inicio JPC">
@@ -48,11 +50,11 @@
       <div class="container">
         <div class="hero-inner">
           <div class="hero-badge">
-            <span class="pill">v2.0</span>
+            <span class="pill">v2.1</span>
             <span>Disponible para freelance · MERN Stack</span>
           </div>
 
-          <h1 class="hero-title">¡Hola! Soy JPC.<br />Diseño salidas de la Matrix.</h1>
+          <h1 class="hero-title">Sé la <span class="tone-exit">salida</span>,<br />no la <span class="tone-matrix">Matrix</span>.</h1>
 
           <p class="hero-sub">
             Webs que <strong>funcionan</strong>, que <strong>comunican</strong>, que no hacen perder el tiempo.
@@ -119,7 +121,11 @@
 
         <div class="skills-grid">
           <div class="skills-col">
-            <span class="skills-col-title">Lenguajes</span>
+            <button type="button" class="skills-col-title" aria-expanded="false" aria-controls="skills-panel-1">
+              <span>Lenguajes</span>
+              <span class="skills-chevron" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 6l4 4 4-4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            </button>
+            <div class="skills-col-body" id="skills-panel-1">
             <div class="skill-pill">
               <svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
                 <path d="M2 2h12l-1 11-5 1.5L3 13 2 2z" stroke-linejoin="round" /><path d="M11 5H5v2h6l-.4 4-2.6.8L5.4 11" stroke-linejoin="round" />
@@ -150,10 +156,15 @@
               </svg>
               TypeScript-ready
             </div>
+                      </div>
           </div>
 
           <div class="skills-col">
-            <span class="skills-col-title">Frameworks</span>
+            <button type="button" class="skills-col-title" aria-expanded="false" aria-controls="skills-panel-2">
+              <span>Frameworks</span>
+              <span class="skills-chevron" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 6l4 4 4-4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            </button>
+            <div class="skills-col-body" id="skills-panel-2">
             <div class="skill-pill">
               <svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true">
                 <ellipse cx="8" cy="8" rx="6.5" ry="2.5" /><ellipse cx="8" cy="8" rx="6.5" ry="2.5" transform="rotate(60 8 8)" /><ellipse cx="8" cy="8" rx="6.5" ry="2.5" transform="rotate(120 8 8)" /><circle cx="8" cy="8" r="1" fill="currentColor" />
@@ -184,10 +195,15 @@
               </svg>
               Bootstrap
             </div>
+                      </div>
           </div>
 
           <div class="skills-col">
-            <span class="skills-col-title">Librerías</span>
+            <button type="button" class="skills-col-title" aria-expanded="false" aria-controls="skills-panel-3">
+              <span>Librerías</span>
+              <span class="skills-chevron" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 6l4 4 4-4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            </button>
+            <div class="skills-col-body" id="skills-panel-3">
             <div class="skill-pill">
               <svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
                 <circle cx="5.5" cy="8.5" r="2.5" /><path d="M8 8l5-5M11 3h2v2" stroke-linecap="round" stroke-linejoin="round" />
@@ -218,10 +234,15 @@
               </svg>
               Winston · Logger
             </div>
+                      </div>
           </div>
 
           <div class="skills-col">
-            <span class="skills-col-title">Herramientas</span>
+            <button type="button" class="skills-col-title" aria-expanded="false" aria-controls="skills-panel-4">
+              <span>Herramientas</span>
+              <span class="skills-chevron" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 6l4 4 4-4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            </button>
+            <div class="skills-col-body" id="skills-panel-4">
             <div class="skill-pill">
               <svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
                 <path d="M5 4l-3 4 3 4M11 4l3 4-3 4" stroke-linecap="round" stroke-linejoin="round" />
@@ -252,10 +273,15 @@
               </svg>
               WebSocket · NPM
             </div>
+                      </div>
           </div>
 
           <div class="skills-col">
-            <span class="skills-col-title">Bases de datos</span>
+            <button type="button" class="skills-col-title" aria-expanded="false" aria-controls="skills-panel-5">
+              <span>Bases de datos</span>
+              <span class="skills-chevron" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 6l4 4 4-4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            </button>
+            <div class="skills-col-body" id="skills-panel-5">
             <div class="skill-pill">
               <svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
                 <ellipse cx="8" cy="4" rx="5" ry="2" /><path d="M3 4v8c0 1.1 2.2 2 5 2s5-.9 5-2V4" /><path d="M3 8c0 1.1 2.2 2 5 2s5-.9 5-2" />
@@ -276,10 +302,17 @@
             </div>
             <div class="skill-pill">
               <svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+                <path d="M4.5 6.5h7l-.8 7H5.3l-.8-7z" stroke-linejoin="round" /><path d="M3.5 6.5h9" stroke-linecap="round" /><path d="M6.2 6.5V5a1.8 1.8 0 013.6 0v1.5" stroke-linecap="round" />
+              </svg>
+              Amazon S3
+            </div>
+            <div class="skill-pill">
+              <svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
                 <ellipse cx="8" cy="4" rx="5" ry="2" /><path d="M3 4v8c0 1.1 2.2 2 5 2s5-.9 5-2V4" />
               </svg>
               PostgreSQL-ready
             </div>
+                      </div>
           </div>
         </div>
       </div>
@@ -293,84 +326,69 @@
           <h2 class="section-title">Dónde entregué, qué aprendí.</h2>
         </header>
 
-        <div class="two-col">
+        <div class="profile-split">
           <div class="col-block">
-            <span class="col-block-title">Certificaciones</span>
-
-            <a target="_blank" rel="noopener" href="https://www.coderhouse.com.uy/certificados/653633eded57d07287e64e51" class="cert-card">
-              <div class="cert-head">
-                <div class="cert-issuer">
-                  <img src="https://upload.wikimedia.org/wikipedia/commons/7/75/Logo_blackbg.png" alt="CoderHouse" />
-                  CoderHouse
+            <span class="col-block-title">Experiencia</span>
+            <div class="split-grid">
+              <article class="exp-item">
+                <div class="exp-meta">
+                  <span>Sep 2023 — Presente</span>
+                  <span>Tiempo completo</span>
                 </div>
-                <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-                  <path d="M5.5 3.5h7v7M12.5 3.5L3.5 12.5" stroke-linecap="round" stroke-linejoin="round" />
-                </svg>
-              </div>
-              <h3 class="cert-title">Desarrollo Web Fullstack</h3>
-              <p class="cert-desc">Servidores backend con Express y Node.js usando Passport, Nodemailer, Bcrypt y Mongoose. Gestión de sesiones, integración con MongoDB y pruebas con Mocha, Chai y Supertest.</p>
-            </a>
+                <h3 class="exp-role">Desarrollador Full-stack</h3>
+                <span class="exp-org">Armada Nacional Uruguaya</span>
+                <ul class="exp-list">
+                  <li>Servidor e interfaz para administrar las multas impuestas dentro del Puerto de Montevideo por la Prefectura Nacional Naval.</li>
+                  <li>Consultoría sobre el sistema web de ventanilla única para trámites públicos náuticos/portuarios.</li>
+                </ul>
+              </article>
 
-            <a target="_blank" rel="noopener" href="https://www.linkedin.com/in/joaquin-perez-coria/details/certifications/1635555088311/single-media-viewer/?profileId=ACoAACVZ9lgBhpcB7IFyixTCJIU6FM7XaIaq3oU" class="cert-card">
-              <div class="cert-head">
-                <div class="cert-issuer">
-                  <img class="invert" src="https://voxy.com/wp-content/uploads/2023/05/Logo-jovenes-Programare1w.png" alt="JaP" />
-                  Jóvenes a Programar
+              <article class="exp-item">
+                <div class="exp-meta">
+                  <span>Sep 2023 — Presente</span>
+                  <span>Freelance</span>
                 </div>
-                <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-                  <path d="M5.5 3.5h7v7M12.5 3.5L3.5 12.5" stroke-linecap="round" stroke-linejoin="round" />
-                </svg>
-              </div>
-              <h3 class="cert-title">Desarrollo Web Frontend</h3>
-              <p class="cert-desc">HTML, CSS, JavaScript, Bootstrap, Git y Express.js. Manejo práctico de MariaDB para una gestión eficaz de la base de datos — un set completo de skills de la pila web.</p>
-            </a>
+                <h3 class="exp-role">Full-stack Freelance</h3>
+                <span class="exp-org">Independiente</span>
+                <ul class="exp-list">
+                  <li>Creación y mantenimiento de aplicaciones web escalables y seguras para múltiples clientes.</li>
+                  <li>Diseñé e implementé soluciones CMS personalizadas para cada requerimiento.</li>
+                </ul>
+              </article>
+            </div>
           </div>
 
           <div class="col-block">
-            <span class="col-block-title">Experiencia</span>
+            <span class="col-block-title">Credenciales</span>
+            <div class="split-grid">
+              <a target="_blank" rel="noopener" href="https://www.linkedin.com/in/joaquin-perez-coria/overlay/Certifications/1587933138/treasury/?profileId=ACoAACVZ9lgBhpcB7IFyixTCJIU6FM7XaIaq3oU" class="cert-card">
+                <div class="cert-head">
+                  <div class="cert-issuer">
+                    CoderHouse
+                    <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                      <path d="M5.5 3.5h7v7M12.5 3.5L3.5 12.5" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </div>
+                  <img src="../img/coderlogo.png" alt="CoderHouse" />
+                </div>
+                <h3 class="cert-title">Desarrollo Web Fullstack</h3>
+                <p class="cert-desc">Servidores backend con Express y Node.js usando Passport, Nodemailer, Bcrypt y Mongoose. Gestión de sesiones, integración con MongoDB y pruebas con Mocha, Chai y Supertest.</p>
+              </a>
 
-            <article class="exp-item">
-              <div class="exp-meta">
-                <span>Sep 2023 — Presente</span>
-                <span>Tiempo completo</span>
-              </div>
-              <h3 class="exp-role">Desarrollador Full-stack</h3>
-              <span class="exp-org">Armada Nacional Uruguaya</span>
-              <ul class="exp-list">
-                <li>Servidor e interfaz para administrar las multas impuestas dentro del Puerto de Montevideo por la Prefectura Nacional Naval.</li>
-                <li>Consultoría sobre el sistema web de ventanilla única para trámites públicos náuticos/portuarios.</li>
-              </ul>
-              <div class="exp-stack">
-                <span class="stack-chip">Node.js</span>
-                <span class="stack-chip">Express</span>
-                <span class="stack-chip">MongoDB</span>
-                <span class="stack-chip">Passport</span>
-                <span class="stack-chip">Handlebars</span>
-                <span class="stack-chip">Bcrypt</span>
-                <span class="stack-chip">Nodemailer</span>
-              </div>
-            </article>
-
-            <article class="exp-item">
-              <div class="exp-meta">
-                <span>Sep 2023 — Presente</span>
-                <span>Freelance</span>
-              </div>
-              <h3 class="exp-role">Full-stack Freelance</h3>
-              <span class="exp-org">Independiente</span>
-              <ul class="exp-list">
-                <li>Creación y mantenimiento de aplicaciones web escalables y seguras para múltiples clientes.</li>
-                <li>Diseñé e implementé soluciones CMS personalizadas para cada requerimiento.</li>
-              </ul>
-              <div class="exp-stack">
-                <span class="stack-chip">React</span>
-                <span class="stack-chip">Node.js</span>
-                <span class="stack-chip">Express</span>
-                <span class="stack-chip">MongoDB</span>
-                <span class="stack-chip">Figma</span>
-                <span class="stack-chip">Nodemailer</span>
-              </div>
-            </article>
+              <a target="_blank" rel="noopener" href="https://www.linkedin.com/in/joaquin-perez-coria/details/certifications/1635555088311/single-media-viewer/?profileId=ACoAACVZ9lgBhpcB7IFyixTCJIU6FM7XaIaq3oU" class="cert-card">
+                <div class="cert-head">
+                  <div class="cert-issuer">
+                    Jóvenes a Programar
+                    <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                      <path d="M5.5 3.5h7v7M12.5 3.5L3.5 12.5" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </div>
+                  <img class="invert" src="https://voxy.com/wp-content/uploads/2023/05/Logo-jovenes-Programare1w.png" alt="JaP" />
+                </div>
+                <h3 class="cert-title">Desarrollo Web Frontend</h3>
+                <p class="cert-desc">HTML, CSS, JavaScript, Bootstrap, Git y Express.js. Manejo práctico de MariaDB para una gestión eficaz de la base de datos — un set completo de skills de la pila web.</p>
+              </a>
+            </div>
           </div>
         </div>
       </div>
@@ -388,13 +406,16 @@
         <div class="work-grid">
           <article class="work-card">
             <div class="work-card-head">
-              <h3 class="work-card-title">Sistema Centinela</h3>
-              <span class="tag gold">Oro</span>
+              <h3 class="work-card-title">Anna Paula Meyer</h3>
+              <span class="tag bronze">Bronce</span>
             </div>
-            <p class="work-card-desc">Sistema de gestión integral para la organización de toda la fuerza naval.</p>
-            <span class="work-card-stack">MongoDB · ExpressJS · React · Node.js</span>
+            <p class="work-card-desc">Landing page super liviana hecha en HTML, CSS y JavaScript.</p>
+            <span class="work-card-stack">HTML · CSS · JavaScript</span>
             <div class="work-card-links">
-              <a class="icon-btn" href="https://github.com/clissic/SIGMU" target="_blank" rel="noopener" aria-label="Ver código en GitHub">
+              <a class="icon-btn" href="https://clissic.github.io/AnaPaulaMeyer/" target="_blank" rel="noopener" aria-label="Visitar sitio en vivo">
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5.5 3.5h7v7M12.5 3.5L3.5 12.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+              <a class="icon-btn" href="https://github.com/clissic/AnaPaulaMeyer" target="_blank" rel="noopener" aria-label="Ver código en GitHub">
                 <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 005.47 7.59c.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.42 7.42 0 014 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
               </a>
             </div>
@@ -436,16 +457,13 @@
 
           <article class="work-card">
             <div class="work-card-head">
-              <h3 class="work-card-title">A.Exclusive eCommerce</h3>
-              <span class="tag test">Demo</span>
+              <h3 class="work-card-title">Sistema Centinela</h3>
+              <span class="tag gold">Oro</span>
             </div>
-            <p class="work-card-desc">eCommerce con JavaScript vanilla diseñado para fines demostrativos. Bootstrap como librería frontend.</p>
-            <span class="work-card-stack">SASS · JavaScript · Node.js · Bootstrap</span>
+            <p class="work-card-desc">Sistema de gestión integral para la organización de toda la fuerza naval.</p>
+            <span class="work-card-stack">MongoDB · ExpressJS · React · Node.js</span>
             <div class="work-card-links">
-              <a class="icon-btn" href="https://clissic.github.io/PF-Perez/" target="_blank" rel="noopener" aria-label="Ver demo en vivo">
-                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5.5 3.5h7v7M12.5 3.5L3.5 12.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              </a>
-              <a class="icon-btn" href="https://github.com/clissic/PF-Perez" target="_blank" rel="noopener" aria-label="Ver código en GitHub">
+              <a class="icon-btn" href="https://github.com/clissic/SIGMU" target="_blank" rel="noopener" aria-label="Ver código en GitHub">
                 <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 005.47 7.59c.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.42 7.42 0 014 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
               </a>
             </div>
@@ -453,33 +471,13 @@
 
           <article class="work-card">
             <div class="work-card-head">
-              <h3 class="work-card-title">JAP eCommerce</h3>
-              <span class="tag test">Demo</span>
+              <h3 class="work-card-title">La Bitácora de Campbell</h3>
+              <span class="tag gold">Oro</span>
             </div>
-            <p class="work-card-desc">Frontend para JAP eCommerce diseñado con fines de demostración. Desarrollado con Bootstrap y JS vanilla.</p>
-            <span class="work-card-stack">HTML · JavaScript · CSS · Bootstrap</span>
+            <p class="work-card-desc">Base de datos de consulta de documentos con acceso por invitación y seguridad de doble factor de autenticación.</p>
+            <span class="work-card-stack">Acceso por invitación · Doble factor</span>
             <div class="work-card-links">
-              <a class="icon-btn" href="https://clissic.github.io/workspace-JAP/" target="_blank" rel="noopener" aria-label="Ver demo en vivo">
-                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5.5 3.5h7v7M12.5 3.5L3.5 12.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              </a>
-              <a class="icon-btn" href="https://github.com/clissic/workspace-JAP" target="_blank" rel="noopener" aria-label="Ver código en GitHub">
-                <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 005.47 7.59c.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.42 7.42 0 014 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
-              </a>
-            </div>
-          </article>
-
-          <article class="work-card">
-            <div class="work-card-head">
-              <h3 class="work-card-title">iCommerce Store</h3>
-              <span class="tag test">Demo</span>
-            </div>
-            <p class="work-card-desc">eCommerce de gadgets fullstack. Desarrollada con MongoDB, ExpressJS, Handlebars y Node.js.</p>
-            <span class="work-card-stack">Node.js · Express · Passport · Nodemailer</span>
-            <div class="work-card-links">
-              <a class="icon-btn" href="https://coderbackend-production.onrender.com/" target="_blank" rel="noopener" aria-label="Ver demo en vivo">
-                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5.5 3.5h7v7M12.5 3.5L3.5 12.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              </a>
-              <a class="icon-btn" href="https://github.com/clissic/curso-backend" target="_blank" rel="noopener" aria-label="Ver código en GitHub">
+              <a class="icon-btn" href="https://github.com/clissic/LBDC" target="_blank" rel="noopener" aria-label="Ver código en GitHub">
                 <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 005.47 7.59c.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.42 7.42 0 014 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
               </a>
             </div>
@@ -492,43 +490,100 @@
     <section id="startup" class="section">
       <div class="container">
         <header class="section-head">
-          <span class="eyebrow">Proyecto founder</span>
-          <h2 class="section-title">Mi startup en construcción.</h2>
+          <span class="eyebrow">Proyectos founder</span>
+          <h2 class="section-title">Startups en construcción.</h2>
         </header>
 
-        <div class="featured">
-          <div class="featured-art">
-            <img src="../img/latiasImgLogo.png" alt="Logo Latias Academy" />
+        <div class="featured-list">
+          <div class="featured">
+            <div class="featured-art">
+              <img class="featured-mark" src="../img/nocta-logo-blanco-nobg.png" alt="Logo Nocta" />
+            </div>
+            <div class="featured-body">
+              <div class="featured-head">
+                <h3 class="featured-title">Nocta</h3>
+                <span class="tag diamond">Diamante</span>
+              </div>
+              <p class="featured-desc">
+                Tu próxima conexión está más cerca. Publicate donde vas. Matcheá con quien está en el mismo lugar. Aplicación web hecha en stack MERN, con almacenamiento en buckets S3 y seguridad post-cuántica. Aplicación mobile para Android e iOS hecha con Expo.
+              </p>
+              <div class="featured-stack">
+                MongoDB · Express · React · Node.js<br />
+                Amazon S3 · Seguridad post-cuántica<br />
+                Expo · Android · iOS
+              </div>
+              <div class="featured-actions">
+                <a class="btn btn-secondary btn-sm" href="https://noctaweb-production.up.railway.app/" target="_blank" rel="noopener">
+                  Visita
+                </a>
+                <a class="btn btn-secondary btn-sm" href="https://github.com/clissic/nocta" target="_blank" rel="noopener">
+                  <svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 005.47 7.59c.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.42 7.42 0 014 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
           </div>
-          <div class="featured-body">
-            <div class="featured-head">
-              <h3 class="featured-title">Latias Academy</h3>
-              <span class="tag diamond">Diamante</span>
+
+          <div class="featured">
+            <div class="featured-art">
+              <img class="featured-mark" src="../img/ConfiApp-logo-blanco.png" alt="Logo ConfiApp" />
             </div>
-            <p class="featured-desc">
-              Plataforma que acerca la educación náutica al escritorio de tu casa — cursos online de navegación costera, astronómica y otros contenidos prácticos. Construida sobre un backend seguro, con alertas personalizadas, generación automática de certificados, gestión segura de usuarios, comunicación por email integrada y logging de errores en tiempo real.
-            </p>
-            <div class="featured-stack">
-              Node.js · Vite · React · Bootstrap · SweetAlert · jsPDF<br />
-              Express · Passport · Nodemailer · Bcrypt · Winston<br />
-              MongoDB
+            <div class="featured-body">
+              <div class="featured-head">
+                <h3 class="featured-title">ConfiApp</h3>
+                <span class="tag diamond">Diamante</span>
+              </div>
+              <p class="featured-desc">
+                Confianza que conecta, tecnología que ordena. Comprá o vendé con un Agente que media la entrega y certifica la operación. El producto se paga por fuera; en la app contratás al Agente que hace de puente de confianza. Aplicación web en stack MERN, con almacenamiento en buckets S3, autenticación mediante servicios digitales y seguridad post-cuántica.
+              </p>
+              <div class="featured-stack">
+                MongoDB · Express · React · Node.js<br />
+                Amazon S3 · Autenticación digital<br />
+                Seguridad post-cuántica
+              </div>
+              <div class="featured-actions">
+                <a class="btn btn-secondary btn-sm" href="https://confiapp.app/" target="_blank" rel="noopener">
+                  Visita
+                </a>
+                <a class="btn btn-secondary btn-sm" href="https://github.com/clissic/confiapp" target="_blank" rel="noopener">
+                  <svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 005.47 7.59c.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.42 7.42 0 014 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+                  GitHub
+                </a>
+              </div>
             </div>
-            <div class="featured-actions">
-              <button type="button" class="btn btn-secondary btn-sm" disabled aria-disabled="true" title="Aún sin despliegue público">
-                Visitar
-                <span class="btn-tag">pronto</span>
-              </button>
-              <a class="btn btn-secondary btn-sm" href="https://github.com/clissic/latias-front" target="_blank" rel="noopener">
-                <svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 005.47 7.59c.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.42 7.42 0 014 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
-                Frontend
-              </a>
-              <a class="btn btn-secondary btn-sm" href="https://github.com/clissic/latias-back" target="_blank" rel="noopener">
-                <svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 005.47 7.59c.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.42 7.42 0 014 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
-                Backend
-              </a>
-              <a class="btn btn-ghost btn-sm" href="https://github.com/clissic/curso-backend" target="_blank" rel="noopener">
-                Apoyar · PayPal
-              </a>
+          </div>
+
+          <div class="featured">
+            <div class="featured-art">
+              <img src="../img/latiasImgLogo.png" alt="Logo Latias Academy" />
+            </div>
+            <div class="featured-body">
+              <div class="featured-head">
+                <h3 class="featured-title">Latias Academy</h3>
+                <span class="tag diamond">Diamante</span>
+              </div>
+              <p class="featured-desc">
+                Plataforma que acerca la educación náutica al escritorio de tu casa — cursos online de navegación costera, astronómica y otros contenidos prácticos. Construida sobre un backend seguro, con alertas personalizadas, generación automática de certificados, gestión segura de usuarios, comunicación por email integrada y logging de errores en tiempo real.
+              </p>
+              <div class="featured-stack">
+                Node.js · Vite · React · Bootstrap · SweetAlert · jsPDF<br />
+                Express · Passport · Nodemailer · Bcrypt · Winston<br />
+                MongoDB
+              </div>
+              <div class="featured-actions">
+                <button type="button" class="btn btn-secondary btn-sm" disabled aria-disabled="true" title="Aún sin despliegue público">
+                  Visita
+                  <span class="btn-tag">pronto</span>
+                </button>
+                <a class="btn btn-secondary btn-sm" href="https://github.com/clissic/latias-front" target="_blank" rel="noopener">
+                  <svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 005.47 7.59c.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.42 7.42 0 014 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+                  Frontend
+                </a>
+                <a class="btn btn-secondary btn-sm" href="https://github.com/clissic/latias-back" target="_blank" rel="noopener">
+                  <svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 005.47 7.59c.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.42 7.42 0 014 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+                  Backend
+                </a>
+              </div>
             </div>
           </div>
         </div>
@@ -540,15 +595,19 @@
             <div class="marquee-item"><img src="../img/brands/BA Logo.png" alt="" /></div>
             <div class="marquee-item"><img src="../img/brands/LA Logo.png" alt="" /></div>
             <div class="marquee-item"><img src="../img/brands/BAu Logo.png" alt="" /></div>
-            <div class="marquee-item"><img src="../img/brands/MC Logo.png" alt="" /></div>
-            <div class="marquee-item"><img src="../img/brands/SIGMU Logo.png" alt="" /></div>
+            <div class="marquee-item"><img src="../img/brands/LBDC Logo.png" alt="" /></div>
+            <div class="marquee-item"><img src="../img/brands/SICEN Logo.png" alt="" /></div>
+            <div class="marquee-item"><img src="../img/brands/NOCTA Logo.png" alt="" /></div>
+            <div class="marquee-item"><img src="../img/brands/CONFIAPP Logo.png" alt="" /></div>
             <div class="marquee-item"><img src="../img/brands/AA Logo.png" alt="" /></div>
             <div class="marquee-item"><img src="../img/brands/APM Logo.png" alt="" /></div>
             <div class="marquee-item"><img src="../img/brands/BA Logo.png" alt="" /></div>
             <div class="marquee-item"><img src="../img/brands/LA Logo.png" alt="" /></div>
             <div class="marquee-item"><img src="../img/brands/BAu Logo.png" alt="" /></div>
-            <div class="marquee-item"><img src="../img/brands/MC Logo.png" alt="" /></div>
-            <div class="marquee-item"><img src="../img/brands/SIGMU Logo.png" alt="" /></div>
+            <div class="marquee-item"><img src="../img/brands/LBDC Logo.png" alt="" /></div>
+            <div class="marquee-item"><img src="../img/brands/SICEN Logo.png" alt="" /></div>
+            <div class="marquee-item"><img src="../img/brands/NOCTA Logo.png" alt="" /></div>
+            <div class="marquee-item"><img src="../img/brands/CONFIAPP Logo.png" alt="" /></div>
           </div>
         </div>
       </div>
@@ -603,13 +662,27 @@
             </button>
           </form>
 
-          <aside class="contact-aside">
-            <span class="quote-mark">“</span>
-            <p class="quote-body">
-              Embárcate en un viaje transformador para tus aspiraciones digitales. Convertir tu visión en una realidad online cautivadora no es magia: es habilidad en acción. Desde el concepto hasta la ejecución, canalizo dedicación y competencia para que tu sitio se destaque.
-            </p>
-            <span class="quote-author">J. Pérez Coria</span>
-          </aside>
+          <div class="contact-side">
+            <aside class="contact-aside">
+              <span class="quote-mark">“</span>
+              <p class="quote-body">
+                Embárcate en un viaje transformador para tus aspiraciones digitales. Convertir tu visión en una realidad online cautivadora no es magia: es habilidad en acción. Desde el concepto hasta la ejecución, canalizo dedicación y competencia para que tu sitio se destaque.
+              </p>
+              <span class="quote-author">J. Pérez Coria</span>
+            </aside>
+
+            <a class="x-card" href="https://x.com/joacoperezcoria" target="_blank" rel="noopener">
+              <img class="x-avatar" src="../img/x-avatar.jpg" alt="" />
+              <span class="x-card-body">
+                <span class="x-name">JPC</span>
+                <span class="x-meta">
+                  <span class="x-handle">@joacoperezcoria <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 3h8v8M13 3L3 13" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                  <span class="x-followers">21 seguidores en X</span>
+                </span>
+                <span class="x-bio">Desarrollo Open Source · Autodidacta</span>
+              </span>
+            </a>
+          </div>
         </div>
       </div>
     </section>
@@ -670,6 +743,8 @@
     </footer>
 
     <script src="../script/easterEgg.js"></script>
+    <script src="../script/skillsAccordion.js"></script>
+    <script src="../script/motion.js"></script>
     <script>
       document.querySelectorAll('.work-card').forEach((card) => {
         card.addEventListener('mousemove', (e) => {
